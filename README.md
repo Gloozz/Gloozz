@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**Gloozz/Gloozz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Gloozz, an aspiring Minecraft plugin developer.
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Java
+* Paper API
+* Spigot API
+* Minecraft server development
+
+## 🎯 Goals
+
+* Create useful Minecraft plugins
+* Improve my Java skills
+* Learn advanced plugin development
+* Share open-source projects on GitHub
+
+## 🚀 Projects
+
+I'm currently learning and working on my first Minecraft plugins.
+
+## 📫 About Me
+
+I enjoy building things for Minecraft servers and learning new programming concepts every day.
